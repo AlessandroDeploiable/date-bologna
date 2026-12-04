@@ -263,6 +263,15 @@ textarea{display:none;resize:vertical;min-height:90px;width:100%;padding:14px;ma
 .hv-logo svg{display:block;width:min(100%,calc((100svh - var(--nav-h) - 270px) * 2.72));min-width:min(100%,300px);height:auto;filter:drop-shadow(0 26px 30px #0005);animation:hvin 1.2s var(--ease) both}
 @keyframes hvin{from{opacity:0;transform:translateY(30px) scale(.97)}to{opacity:1;transform:none}}
 .hv-bot{display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap}
+.hv-act{display:flex;align-items:center;gap:clamp(14px,1.6vw,24px);flex-wrap:wrap}
+.hero .hv-chef{display:flex;align-items:center;gap:12px;padding:8px 20px 8px 8px;background:var(--cream);color:var(--ink)!important;border:4px solid #fff;border-radius:14px 34px 14px 34px;box-shadow:5px 5px 0 var(--ink);text-decoration:none;transform:rotate(-1.5deg);transition:transform .3s var(--ease);animation:hvin 1.2s .25s var(--ease) both}
+.hero .hv-chef:hover{transform:rotate(0) translateY(-2px)}
+.hv-chef img{width:58px;height:58px;border-radius:50%;object-fit:cover;flex:none;border:3px solid var(--blu)}
+.hv-chef span{display:flex;flex-direction:column;line-height:1.1;text-align:left}
+.hv-chef small{font:700 10px/1 var(--sans);letter-spacing:.14em;text-transform:uppercase;opacity:.65;margin-bottom:5px}
+.hv-chef b{font:700 21px/1 var(--serif);letter-spacing:-.02em}
+.hv-chef em{font:500 13px/1.2 var(--sans);font-style:normal;margin-top:5px}
+@media(max-width:700px){.hv-act{flex-direction:column;align-items:stretch;gap:16px}.hero .hv-chef{transform:none}}
 .hv-line{margin:0;font:400 clamp(30px,4.4vw,72px)/1 var(--serif);letter-spacing:-.04em;font-variation-settings:"opsz" 144,"SOFT" 100}
 .hv-line em{font-style:italic;color:var(--lemon,#c6e0ff);font-variation-settings:"opsz" 144,"SOFT" 100,"WONK" 1}
 @media(max-width:700px){.hero .hv{min-height:calc(100svh - var(--nav-h))}.hv-logo svg{width:100%}.hv-bot{flex-direction:column;align-items:stretch}.hero .hv .btn{width:100%;justify-content:space-between}}
@@ -742,7 +751,7 @@ img[src="assets/web/marco-sticker.webp"]{filter:none!important;object-position:5
 <section class="hero mat" id="hero" data-nav="hero" aria-labelledby="hero-title"><div class="hv">
 <div class="hv-top lab"><span>Cucina gourmet a domicilio</span><span>Bologna</span></div>
 <h1 id="hero-title" class="hv-logo"><span class="sr">DaTè</span><span class="hv-lw"><svg viewBox="0 0 568 209" aria-hidden="true" focusable="false"><defs><clipPath id="ca"><rect x="455" y="-2" width="115" height="50"/></clipPath></defs><use href="#logo"/><use class="acc" href="#logo" clip-path="url(#ca)"/></svg></span></h1>
-<div class="hv-bot"><p class="hv-line">Chef a domicilio.<br><em>Non è uno scherzo.</em></p><a class="btn hero-cta" href="#prenota">Prenota <span class="ar"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></span></a></div>
+<div class="hv-bot"><p class="hv-line">Chef a domicilio.<br><em>Non è uno scherzo.</em></p><div class="hv-act"><a class="hv-chef" href="#chef"><img src="assets/web/marco-avatar.webp" width="96" height="96" alt="Marco Pincherle"><span><small>Lo chef</small><b>Marco Pincherle</b><em>In cucina a Bologna dal 2021</em></span></a><a class="btn hero-cta" href="#prenota">Prenota <span class="ar"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></span></a></div></div>
 </div>
 <div class="hero-in hero-legacy" aria-hidden="true">
 <div class="hero-copy"><div class="kick lab"><i></i><span>Da Bologna, a casa tua</span></div><h2 id="hero-title-old"><span class="ln"><span>Non</span></span><span class="ln"><span><em>scomodarti.</em></span></span></h2><p class="lead">Portiamo noi lo chef nella tua cucina.</p></div>
